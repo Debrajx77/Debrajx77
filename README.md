@@ -115,12 +115,12 @@
 
 <p align="center">
   <a href="https://leetcode.com/debraj1127s">
-    <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
+    <img src="https://leetcard.jacoblin.cool/debraj1127s?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-YOUR__LEETCODE__USERNAME-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0d1117" alt="LeetCode badge" />
+  <img src="https://img.shields.io/badge/LeetCode-debraj1127s-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0d1117" alt="LeetCode badge" />
 </p>
 
 <br/>
