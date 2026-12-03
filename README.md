@@ -114,7 +114,7 @@
 <h2 align="center">🧩 LeetCode Stats</h2>
 
 <p align="center">
-  <a href="https://leetcode.com/YOUR_LEETCODE_USERNAME">
+  <a href="https://leetcode.com/debraj1127s">
     <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
   </a>
 </p>
